@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#15142b">
+  <meta name="description" content="Find your room, troubleshoot AV equipment, computers, and printers, and prepare an IT support report.">
+  <title>RoomReady · Campus technology help</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#workspace">Skip to content</a>
+  <div class="shell">
+    <aside class="sidebar" aria-label="RoomReady navigation">
+      <a class="brand" href="/" data-route>
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4.5" width="18" height="13" rx="2.5"></rect><path d="m9 11 2 2 4-4M8 21h8m-4-3.5V21"></path>
+          </svg>
+        </span>
+        <span>RoomReady<small>Classroom AV help</small></span>
+      </a>
+      <nav class="nav" aria-label="Workspace">
+        <a class="nav-link" href="/" data-route data-nav="rooms"><span data-icon="grid"></span>Find a room</a>
+        <a class="nav-link" href="/?view=insights" data-route data-nav="insights"><span data-icon="chart"></span>Analytics</a>
+      </nav>
+      <div class="sidebar-end"><span class="demo-dot"></span><div>Demo workspace<small>Uses sample room setups</small></div></div>
+    </aside>
+    <main id="workspace" tabindex="-1">
+      <header class="topbar">
+        <p id="breadcrumb">Workspace</p>
+        <span class="top-label"><span data-icon="tool"></span>IT support</span>
+      </header>
+      <div id="content" class="content"></div>
+    </main>
+  </div>
+  <p class="toast" id="toast" role="status" aria-live="polite" hidden></p>
+  <noscript><p class="noscript">RoomReady needs JavaScript to run the troubleshooting guides.</p></noscript>
+</body>
+</html>
